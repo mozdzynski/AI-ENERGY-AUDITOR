@@ -1,0 +1,6 @@
+{
+  "name": "AI Energy Auditor",
+  "description": "Narzędzie do ekspresowego audytu faktur energetycznych dla PBE Elbud Poznań S.A.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
